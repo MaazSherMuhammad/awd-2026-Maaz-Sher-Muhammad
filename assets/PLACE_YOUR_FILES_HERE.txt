@@ -1,0 +1,10 @@
+Put these files here before publishing:
+
+1. Maaz_Sher_Muhammad_CV.pdf   -> goes directly in this "assets" folder
+                                   (linked from the "Download CV" / "Download Resume" buttons)
+
+2. Any real photos             -> assets/images/
+3. Any custom icons            -> assets/icons/
+
+Nothing in this folder is required for the site to load and look correct —
+these are just the download/CV link target and image slots for you to fill in later.
