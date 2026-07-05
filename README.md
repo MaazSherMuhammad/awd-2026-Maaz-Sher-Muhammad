@@ -1,38 +1,225 @@
-# Maaz Sher Muhammad — Portfolio
+# 🌐 Maaz Sher Muhammad – Portfolio
 
-A premium, dark-glassmorphism portfolio built with vanilla HTML5, CSS3 and JavaScript (no framework required).
+Welcome to my personal portfolio repository! This website showcases my journey as a **Software Engineering student**, highlighting my technical skills, projects, education, certifications, and passion for building modern web applications and intelligent software solutions.
 
-## File structure
-```
+---
+
+# 🚀 About Me
+
+Hello! I'm **Maaz Sher Muhammad**, a passionate **Software Engineering student**, **Frontend Web Developer**, and aspiring **Full-Stack Developer**.
+
+I enjoy transforming creative ideas into functional, user-friendly, and impactful digital solutions. My interests include **Web Development**, **Software Engineering**, **Artificial Intelligence**, and **UI/UX Design**.
+
+> **"Building Modern Web Experiences with Creativity & Innovation."**
+
+---
+
+# 🎓 Education
+
+## Bachelor of Science in Software Engineering
+
+**CGPA:** **2.91**
+
+Currently pursuing a Bachelor's degree in Software Engineering with a strong interest in designing scalable software solutions and modern web applications.
+
+Throughout my academic journey, I have gained experience through coursework, personal projects, internships, and continuous self-learning.
+
+---
+
+# 💼 Career Goals
+
+My goal is to become a skilled **Software Engineer** specializing in:
+
+* 🌐 Full-Stack Web Development
+* 🤖 Artificial Intelligence
+* 💻 Software Engineering
+* 🎨 UI/UX Design
+* ☁️ Cloud Technologies
+
+I aspire to develop innovative applications that solve real-world problems while continuously improving my technical expertise, creativity, and problem-solving abilities.
+
+---
+
+# 🛠️ Technologies & Skills
+
+### Frontend Development
+
+* HTML5
+* CSS3
+* JavaScript
+* Responsive Web Design
+
+### Programming Languages
+
+* C++
+* Java
+* Python
+
+### Database
+
+* MySQL
+* SQL
+
+### Tools & Platforms
+
+* Git
+* GitHub
+* Visual Studio Code
+* Figma
+
+### Soft Skills
+
+* Problem Solving
+* Team Collaboration
+* Critical Thinking
+* Time Management
+* Communication
+
+---
+
+# 📂 Featured Projects
+
+## 📅 Smart Appointment System
+
+A web-based appointment management system that allows users to schedule, manage, and organize appointments efficiently.
+
+**Technologies Used**
+
+* HTML
+* CSS
+* JavaScript
+* MySQL
+
+---
+
+## 🚍 Transport Management System
+
+A transportation management application designed to streamline vehicle scheduling, route management, and transport operations.
+
+**Technologies Used**
+
+* HTML
+* CSS
+* JavaScript
+* SQL
+
+---
+
+## 🌐 Personal Portfolio Website
+
+A responsive and modern portfolio website showcasing my skills, projects, education, certifications, and professional journey.
+
+---
+
+More exciting projects will be added as I continue learning and building innovative solutions.
+
+---
+
+# 🏆 Certifications
+
+* Web Development Courses
+* Software Engineering Workshops
+* Digital Marketing Internship
+* AI & Technology Bootcamps
+* Git & GitHub Fundamentals
+* Professional Development Certifications
+
+*(More certifications will be added as I continue expanding my knowledge.)*
+
+---
+
+# ❤️ Hobbies
+
+When I'm not coding, I enjoy:
+
+* 💻 Building Personal Projects
+* 📚 Learning New Technologies
+* 🎮 Gaming
+* 🎵 Listening to Music
+* 🌍 Exploring Modern UI Designs
+* 🚀 Keeping Up with AI Innovations
+
+---
+
+# 🌍 My Vision
+
+I believe technology has the power to solve meaningful problems.
+
+My vision is to become a professional Software Engineer who builds innovative, scalable, and intelligent software solutions that make a positive impact on people's lives.
+
+I aim to continuously learn, grow, and contribute to the tech community through creativity, collaboration, and open-source development.
+
+---
+
+# 📸 Portfolio Features
+
+* ✨ Modern Glassmorphism UI
+* 📱 Fully Responsive Design
+* ⚡ Smooth Scrolling
+* 🎨 Interactive Animations
+* 👨‍💻 About Me Section
+* 🛠️ Skills Showcase
+* 📂 Projects Gallery
+* 🎓 Education Timeline
+* 📜 Certifications Section
+* 📄 Download CV Option
+* 📞 Contact Section
+* 🌙 Professional User Experience
+
+---
+
+# 🛠️ Built With
+
+* HTML5
+* CSS3
+* JavaScript
+* Google Fonts
+* Font Awesome
+* Git & GitHub
+
+---
+
+# 📁 Repository Structure
+
+```text
 portfolio/
-├── index.html
-├── css/
-│   ├── style.css        # design tokens, layout, components, animations
-│   └── responsive.css   # tablet / mobile breakpoints
-├── js/
-│   └── script.js        # loader, typing effect, counters, cursor glow, tilt, form
-└── assets/
-    ├── images/
-    └── icons/
+│── index.html
+│── assets/
+│   ├── images/
+│   ├── icons/
+│── css/
+│   ├── style.css
+│   └── responsive.css
+│── js/
+│   └── script.js
+│── resume/
+│── README.md
 ```
 
-## Before you publish — things to swap in
-1. **Resume PDF** — `index.html` links to `assets/Maaz_Sher_Muhammad_CV.pdf` (Download CV / Download Resume buttons). Add your actual CV file at that path — I didn't have the underlying PDF file to copy in, only the text/image you pasted.
-2. **Social links** — GitHub, LinkedIn, Facebook, Instagram currently point to placeholder root URLs (`https://github.com/`, etc.) in three places: hero, contact section, and footer. Replace with your real profile URLs.
-3. **Project links** — Each of the 6 project cards has a "GitHub" and "Live Demo" button pointing to `#`. Point these at your real repos/demos as they go live.
-4. **Certificates section** — 4 placeholder cards ("Add Certificate Title"). Replace with real certificate names/issuers once you have them.
-5. **Testimonials section** — 3 placeholder quotes clearly marked as placeholders. Swap for real feedback from instructors/teammates when you have it — I didn't fabricate real people's names or quotes.
-6. **Hero visual** — currently an SVG illustration (per the brief's fallback instruction, since no photo file was available on disk to embed). Swap in a real photo inside `.hero-photo-ring` if you'd like.
-7. **Achievement counters** — Projects (6), Technologies (10+), Courses (30+), Hours (500+) are reasonable placeholder estimates — adjust the `data-count` attributes in `index.html` to your real numbers.
-8. **Contact form** — front-end only right now (shows a status message on submit but doesn't send anywhere). Wire it to a backend or a service like Formspree/EmailJS to actually receive messages.
-9. **Google Map** — embedded for Nowshera, KPK. Fine as-is, or replace with a specific address.
+---
 
-## Note on the brief
-The color palette you gave (`#0F172A`, `#111827`, `#1E293B` navy shades) reads as a **dark** theme even though the brief said "light Theme" — I went with dark since that's what the palette and "neon accent" / glassmorphism direction clearly point to. Let me know if you actually wanted a light background and I'll flip it.
+# 📬 Contact
 
-## Tech used
-- Font Awesome 6 (icons, via CDN)
-- AOS (scroll animations, via CDN)
-- GSAP (card tilt effect, via CDN)
-- Poppins + Inter (Google Fonts)
-- Vanilla JS: typing effect, animated counters, particle canvas, cursor glow, mobile menu, ripple buttons, mouse parallax
+Feel free to connect with me for collaborations, internships, freelance opportunities, or exciting software development projects.
+
+📧 **Email:** [your-email@example.com](mailto:your-email@example.com)
+
+💼 **LinkedIn:** https://linkedin.com/in/your-profile
+
+🐙 **GitHub:** https://github.com/yourusername
+
+🌐 **Portfolio:** https://your-portfolio-link.com
+
+---
+
+# ⭐ Support
+
+If you like this portfolio or find it helpful, please consider giving this repository a **⭐ Star**.
+
+Your support motivates me to continue learning, building, and contributing to the developer community.
+
+---
+
+## Thank You for Visiting! ❤️
+
+*"Code. Learn. Build. Innovate."* 🚀
